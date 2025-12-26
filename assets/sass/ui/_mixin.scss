@@ -1,0 +1,17 @@
+@mixin title($weight, $color){
+    font-size: 20px;
+    font-weight: $weight;
+    color: $color;
+}
+
+@mixin content($weight, $color){
+    font-size: 18px;
+    font-weight: $weight;
+    color: $color;
+}
+
+@mixin text($weight, $color){
+    font-size: 15px;
+    font-weight: $weight;
+    color: $color;
+}

@@ -1,0 +1,31 @@
+.intro{
+    padding: 20px;
+    background-color: #353A40;
+
+    &__content{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+
+        &__title{
+            margin-left: 13px;
+            @include title(600, $white)
+        }
+
+        &__icon{
+            display: flex;
+            gap: 25px;
+            margin-right: 13px;
+
+            .icon{
+                padding: 12px 15px;
+                background: linear-gradient(320.66deg, #2F353A 14.75%, #1C1F22 84.81%);
+                border-radius: 50%;
+                font-size: 18px;
+                font-weight: 500;
+                color: $white;
+            }
+        }
+    }
+}

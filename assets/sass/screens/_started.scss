@@ -1,0 +1,48 @@
+.started{
+    padding: 40px 0px;
+    background-color: #353A40;
+
+    &__content{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+        &__title{
+            @include content(600, $white)
+        }
+
+        &__wrap{
+            display: flex;
+            gap: 20px;
+
+            .card{
+                display: flex;
+                flex-direction: column;
+                gap: 0px;
+
+                &__img{
+                    width: 180px;
+                    height: 180px;
+                    border-radius: 25px 25px 0px 0px;
+                }
+
+                &__list{
+                    padding: 20px 10px;
+                    background-color: #282C30;
+                    border-radius: 0px 0px 25px 25px;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+
+                    &__title{
+                        @include content(600, $pink)
+                    }
+
+                    &__text{
+                        @include text(500, #7F8489)
+                    }
+                }
+            }
+        }
+    }
+}

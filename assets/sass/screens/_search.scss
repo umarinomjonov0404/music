@@ -1,0 +1,170 @@
+.search{
+    padding: 40px;
+    background-color: #353A40;
+
+    &__content{
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+
+        &__header{
+            display: flex;
+            align-items: center;
+            gap: 300px;
+
+            .text{
+                font-size: 20px;
+                color: $white;
+                font-weight: 600;
+            }
+
+            .icon{
+                font-size: 17px;
+                color: $white;
+                padding: 13px 15px;
+                background: linear-gradient(320.66deg, #2F353A 14.75%, #1C1F22 84.81%);
+                border-radius: 50%;
+            }
+        }
+
+        &__item{
+            display: flex;
+            margin-left: 10px;
+            position: relative;
+
+            .inp{
+                padding: 15px 80px;
+                font-size: 18px;
+                font-weight: 500;
+                color: #7F8489;
+                border-radius: 30px;
+                background: linear-gradient(320.66deg, #2F353A 14.75%, #1C1F22 84.81%);
+            }
+
+            .item__icon{
+                position: absolute;
+                top: 13px;
+                left: 30px;
+                font-size: 22px;
+                color: $white;
+            }
+        }
+
+        &__wrap{
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+
+            .title{
+                @include content(600, $white)
+            }
+
+            .wrap{
+                display: flex;
+                flex-wrap: wrap;
+                gap: 15px;
+
+                .card{
+                    width: 40%;
+                    display: flex;
+                    background-color: #282C30;
+                    border-radius: 50px 25px 25px 50px;
+
+                    &__img{
+                        width: 60px;
+                        height: 60px;
+                        border-radius: 50%;
+                    }
+
+                    &__list{
+                        padding: 18px 30px 21px 30px;
+
+                        &__text{
+                            font-size: 18px;
+                            color: $white;
+                        }
+                    }
+                }
+            }
+        }
+
+        &__footer{
+            display: flex;
+            flex-direction: column;
+            margin-top: 40px;
+            background-color: #1C1F22;
+            gap: 0px;
+            padding: 40px 20px;
+            border-radius: 30px;
+            position: relative;
+            right: 50px;
+
+            .el{
+                display: flex;
+                gap: 20px;
+                margin-left: 30px;
+
+                &__img{
+                    width: 70px;
+                    height: 70px;
+                    border-radius: 50%;
+                    margin-top: -20px;
+                }
+
+                &__list{
+                    display: flex;
+                    flex-direction: column;
+                    gap: 5px;
+
+                    &__title{
+                        @include text(600, $white)
+                    }
+
+                    &__text{
+                        @include text(400, $gray)
+                    }
+                }
+
+                &__icon{
+                    display: flex;
+                    gap: 20px;
+                    margin-top: 10px;
+                    margin-left: 15px;
+
+                    &__icon{
+                        font-size: 22px;
+                        color: $white;
+                    }
+                }
+            }
+
+            .footer{
+                display: flex;
+                margin-top: 40px;
+                background-color: #1C1F22;
+                gap: 50px;
+                padding: 15px 0px 15px 32px;
+                border-radius: 30px;
+                margin-right: 0px;
+                text-align: center;
+
+                &__card{
+                    display: flex;
+                    flex-direction: column;
+                    gap: 5px;
+
+                    &__icon{
+                        font-size: 20px;
+                        color: $white;
+                    }
+
+                    &__text{
+                        font-size: 18px;
+                        color: $white;
+                        font-weight: 500;
+                    }
+                }
+            }
+        }
+    }
+}
